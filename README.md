@@ -222,4 +222,8 @@ This repository has all the questions I have solved in DSA on Leetcode.
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Dishi-glitch/DSA/tree/master/0796-rotate-string) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dishi-glitch/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
