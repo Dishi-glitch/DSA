@@ -1,37 +1,21 @@
 class Solution {
 public:
-    int majorityElement(vector<int>& arr) {
+    int majorityElement(vector<int>& nums) {
+        int freq=0, ans=0;
+        int n= nums.size();
 
-        int cnt = 0;
-        int el = 0;
-
-        // Finding candidate
-        for(int i = 0; i < arr.size(); i++) {
-
-            if(cnt == 0) {
-                cnt = 1;
-                el = arr[i];
+        for(int i=0; i<n; i++){
+            if(freq==0){
+                ans= nums[i];
             }
-            else if(el == arr[i]) {
-                cnt++;
+
+            if(nums[i]== ans){
+                freq++;
             }
-            else {
-                cnt--;
+            else{
+                freq--;
             }
         }
-
-        // Checking candidate
-        int cnt1 = 0;
-        for(int i = 0; i < arr.size(); i++) {
-            if(el == arr[i]) {
-                cnt1++;
-            }
-        }
-
-        if(cnt1 > arr.size()/2) {
-            return el;
-        }
-
-        return -1;
+        return ans;
     }
 };
