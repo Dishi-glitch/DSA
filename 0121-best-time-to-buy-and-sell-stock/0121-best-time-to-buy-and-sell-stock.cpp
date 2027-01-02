@@ -7,7 +7,7 @@ public:
 
         for (int i = 1; i < n; i++) {
             profit = max(profit, prices[i] - minbuy);
-            minbuy = min(minbuy, prices[i]);
+            minbuy = min(minbuy, prices[i]); 
         }
 
         return profit;
